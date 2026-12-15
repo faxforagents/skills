@@ -75,8 +75,9 @@ Review requests notify a person.
 A live send requires approval or an allowing policy.
 The tool table lists required credential scopes.
 
-The launch-v3 price card took effect on 2026-11-12.
+The launch-v4 price card took effect on 2026-11-27.
 Sending costs $0.039 per page, and receiving costs $0.019 per page.
+A page received on a number in Germany or Sweden costs $0.025, in the United Kingdom $0.023.
 Numbers cost $2 monthly, and the Agent workspace costs $19 monthly.
 Sandbox pages cost nothing.
 Use `get_fax_capabilities` and `quote_fax` for current routes and exact prices.
